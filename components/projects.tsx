@@ -5,6 +5,9 @@ import { Eyebrow } from "@/components/ui/eyebrow";
 import { Reveal } from "@/components/ui/reveal";
 import { projects } from "@/lib/site";
 
+const keepLastWordsTogether = (text: string) =>
+  text.replace(/ (\S+)$/, "\u00A0$1");
+
 export function Projects() {
   return (
     <section
@@ -57,7 +60,9 @@ export function Projects() {
                   <p className="type-caption-3 uppercase tracking-wider text-charcoal/40">
                     {project.number} / {project.category}
                   </p>
-                  <h3 className="mt-2 type-heading-5">{project.name}</h3>
+                  <h3 className="mt-2 type-heading-5">
+                    {keepLastWordsTogether(project.name)}
+                  </h3>
                   <p className="mt-2 inline-flex items-center gap-2 type-caption-1 text-charcoal/55">
                     <MapPin aria-hidden="true" size={16} weight="regular" />
                     {project.location}

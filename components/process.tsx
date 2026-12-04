@@ -21,7 +21,7 @@ export function Process() {
                 id="process-heading"
                 className="mt-6 max-w-sm type-heading-3"
               >
-                Three steps, clearly handled.
+                Three steps, clearly{"\u00A0"}handled.
               </h2>
             </Reveal>
             <Reveal delay={0.1}>

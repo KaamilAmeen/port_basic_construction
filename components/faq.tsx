@@ -25,7 +25,7 @@ export function Faq() {
           <div className="lg:col-span-4">
             <Eyebrow>FAQ</Eyebrow>
             <h2 id="faq-heading" className="mt-6 max-w-sm type-heading-3">
-              Questions, answered.
+              Questions,{"\u00A0"}answered.
             </h2>
             <p className="mt-6 max-w-sm type-body-3 text-charcoal/65">
               If something is not covered here, send a note and we will answer
